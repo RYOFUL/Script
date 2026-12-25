@@ -30,7 +30,8 @@ HOST-SUFFIX,cover.mangabz.com,Emby
 # cc
 HOST-SUFFIX,ccemby.eu.org,Emby Direct
 HOST-SUFFIX,mxxxh.de,Emby Direct
-HOST-SUFFIX,hka-emby.aliz.work,Emby
+
+HOST-SUFFIX,test.28.al,Emby Direct
 
 # Pilipili
 HOST-SUFFIX,pilipiliultra.com,Emby Direct
@@ -53,6 +54,7 @@ HOST-SUFFIX,okemby.org,Emby Direct
 
 # FM
 HOST-SUFFIX,tingfm.com,Emby
-
+# HKA
+HOST-SUFFIX,hka-emby.aliz.work,Emby
 
 
